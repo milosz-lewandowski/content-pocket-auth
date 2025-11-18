@@ -78,6 +78,7 @@ public class ActivationService {
                             : now.plus(ta.getPeriod().getValue());
                         user.setActivationExpiryDate(newExpiry);
                     }
+                    default -> throw new IllegalStateException("Unexpected Activation subclass: " + activation.getClass());
                 }
                 return ActivationResult
                     .activated(userRepo.save(user));

@@ -8,7 +8,7 @@ import lombok.NoArgsConstructor;
 @Entity
 @DiscriminatorValue("PERMANENT")
 @Getter @NoArgsConstructor
-public final class PermanentActivation extends Activation {
+public class PermanentActivation extends Activation {
 
     public PermanentActivation(String code) {
         super(code, Status.AVAILABLE);

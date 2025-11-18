@@ -9,7 +9,7 @@ import lombok.*;
 @Entity
 @DiscriminatorValue("TEMPORARY")
 @Getter @NoArgsConstructor
-public final class TemporaryActivation extends Activation {
+public class TemporaryActivation extends Activation {
 
     @Enumerated(EnumType.STRING)
     private Period period;

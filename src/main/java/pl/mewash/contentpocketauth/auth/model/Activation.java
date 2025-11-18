@@ -11,7 +11,8 @@ import java.time.LocalDateTime;
 @Inheritance(strategy = InheritanceType.SINGLE_TABLE)
 @DiscriminatorColumn(name = "type", discriminatorType = DiscriminatorType.STRING)
 @Getter @NoArgsConstructor(access = AccessLevel.PROTECTED)
-public sealed abstract class Activation permits TemporaryActivation, PermanentActivation{
+//public sealed abstract class Activation permits TemporaryActivation, PermanentActivation{
+public abstract class Activation {
 
     @Id
     @Column(length = 26)
