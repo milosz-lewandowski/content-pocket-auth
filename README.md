@@ -1,0 +1,1 @@
+ContentPocket Auth is a security part of experimental Web ContentPocket with JPro & on-demand session container building.    
